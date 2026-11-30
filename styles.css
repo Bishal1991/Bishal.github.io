@@ -5,8 +5,8 @@
 :root {
   --bg-deep: #0b0d14;
   --bg-surface: #131624;
-  --bg-card: rgba(22, 25, 41, 0.72);
-  --bg-card-hover: rgba(28, 32, 54, 0.86);
+  --bg-card: rgba(17, 20, 34, 0.84);
+  --bg-card-hover: rgba(24, 28, 48, 0.92);
   --border-subtle: rgba(112, 165, 253, 0.16);
   --border-glow: rgba(191, 145, 243, 0.45);
 
@@ -1238,11 +1238,11 @@ main, header, footer, .morph-hud {
 .toast {
   position: fixed;
   left: 50%;
-  bottom: 28px;
-  transform: translate(-50%, 24px);
-  padding: 11px 20px;
+  top: 84px;
+  transform: translate(-50%, -14px);
+  padding: 10px 20px;
   border-radius: 999px;
-  background: rgba(16, 20, 34, 0.95);
+  background: rgba(14, 17, 30, 0.95);
   border: 1px solid var(--neon-cyan);
   color: var(--neon-cyan);
   font-family: var(--font-mono);
